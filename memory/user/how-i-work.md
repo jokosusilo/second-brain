@@ -27,7 +27,7 @@ Spec → phased plans → review per phase, with AGENTS.md in every repo.
 - I build the same design in several stacks to compare them.
 
 ## Related
-[[api-auth-kits/overview]] · [[hono-kit]] · [[gk]] · [[next-kit]]
+[[ai-agents]] (skills behind this workflow) · [[dotfiles]] · [[api-auth-kits/overview]] · [[hono-kit]] · [[gk]] · [[next-kit]]
 
 **Why:** Shared context so every agent works the way I expect, in any repo.
 **How to apply:** Follow these defaults unless the repo's AGENTS.md says otherwise.

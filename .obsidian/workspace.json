@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "memory/projects/hono-kit.md",
+                "file": "memory/projects/site.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "hono-kit"
+              "title": "site"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "memory/projects/hono-kit.md",
+                "file": "memory/projects/site.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "memory/projects/hono-kit.md",
+                "file": "memory/projects/site.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "memory/projects/hono-kit.md",
+                "file": "memory/projects/site.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -190,14 +190,27 @@
   },
   "active": "1b62c279a74970a3",
   "lastOpenFiles": [
-    "memory/projects/hw.md",
-    "memory/projects/next-kit.md",
+    "memory/projects/ai-agents.md",
+    "memory/projects/dotfiles.md",
     "memory/projects/vima.md",
+    "memory/projects/site.md",
+    "memory/projects/next-kit.md",
+    "memory/projects/hw.md",
+    "memory/projects/hono-kit.md",
+    "memory/projects/disainary.md",
+    "memory/projects/camy/camy-frontend.md",
+    "memory/projects/camy/camy-backend.md",
+    "memory/projects/camy/camy.md",
+    "memory/projects/camy.md",
+    "memory/projects/camy/camy-chatbot.md",
+    "memory/projects/camy",
+    "memory/projects/camy-chatbot.md",
+    "memory/projects/eppid.md",
+    "memory/projects/anri.md",
     "memory/projects/fk.md",
     "wiki/learning/api-auth-kits/overview.md",
     "wiki/learning/api-auth-kits",
     "memory/projects/gk.md",
-    "memory/projects/hono-kit.md",
     "memory/user/how-i-work.md",
     "index.md",
     "AGENTS.md",
@@ -205,8 +218,6 @@
     "workflows/tidy.md",
     "workflows/save.md",
     "workflows/ask.md",
-    "workflows/digest.md",
-    "CLAUDE.md",
     "notes",
     "memory/user",
     "memory/projects",
@@ -214,9 +225,6 @@
     "memory",
     "wiki/research/sources",
     "wiki/research/entities",
-    "wiki/research/concepts",
-    "wiki/research",
-    "Untitled 1.md",
-    "Untitled.md"
+    "wiki/research/concepts"
   ]
 }

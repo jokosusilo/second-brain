@@ -75,6 +75,12 @@ Memory pages also end with **Why:** (why it matters) and, when useful, **How to 
 ## Naming
 
 - File names: lowercase, words joined with hyphens: `llm-wiki-pattern.md`.
+- Projects are organized by product, not by disk location. A product with one repo gets one file
+  `memory/projects/<product>.md`. A product with more than one repo gets a folder
+  `memory/projects/<product>/` with a hub page `<product>.md` (product summary, a folder map of
+  every local path → repo → branch → role, product-level open work) and one page per repo named
+  `<product>-<role>.md` (for example `camy-backend.md`).
+- File names stay unique across the vault, so `[[name]]` links work without a folder path.
 - One topic per page. One fact or decision group per memory file.
 - Link with `[[file-name]]` (Obsidian style). Links to pages that do not exist yet are allowed. They mark gaps.
 
