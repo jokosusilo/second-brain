@@ -14,6 +14,10 @@ Agents read this first and update it with every change.
 
 ## Memory / User
 - [[how-i-work]] — workflow (spec → plans → review), tool defaults, working style
+- [[writing-voice]] — my article voice: casual Indonesian, personal opening, short, credit sources (draft)
+
+## Writing
+- [[ideas]] — backlog of article ideas for my site
 
 ## Memory / Projects
 - [[hono-kit]] — Hono + MySQL API kit, the reference version

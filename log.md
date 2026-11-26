@@ -12,3 +12,4 @@ Format: `## [YYYY-MM-DD] <operation> | <title or path> | <agent>`
 ## [2026-11-26] save | memory/projects/site, memory/projects/disainary | claude-code
 ## [2026-11-26] save | AGENTS.md: rule for multi-repo products | claude-code
 ## [2026-11-26] save | memory/projects/dotfiles, memory/projects/ai-agents (+ link in how-i-work) | claude-code
+## [2026-11-26] save | writing/ (ideas, articles), workflows/write, memory/user/writing-voice (draft), AGENTS.md | claude-code

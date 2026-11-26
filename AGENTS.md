@@ -34,6 +34,8 @@ The idea comes from Karpathy's "LLM Wiki" pattern: knowledge is written once int
 | `memory/user/` | Who the user is, preferences, how they work | On request |
 | `memory/projects/` | Context and decisions per project | On request |
 | `memory/lessons/` | What worked, what didn't, feedback | On request |
+| `writing/ideas.md` | Backlog of article ideas for the user's site | On request |
+| `writing/articles/<slug>/` | `brief.md` (plan) and `draft.md` (text) per article in progress | On request |
 | `notes/` | The user's own notes and journal | **Never** |
 
 ## Workflows
@@ -46,6 +48,14 @@ Follow the matching file in `workflows/` step by step.
 | "ask the brain", "what do we know about…" | [[workflows/ask]] |
 | "save this", "remember this" | [[workflows/save]] |
 | "tidy up", "health check" | [[workflows/tidy]] |
+| "write an article", "make a brief", "draft this" | [[workflows/write]] |
+
+## Content types
+
+- `wiki/` holds knowledge: what is true, with sources.
+- `memory/` holds context: about the user and their projects.
+- `writing/` holds output: what the user wants to say, in their voice. Before writing for the user,
+  read [[writing-voice]]. Never invent personal stories or experiences.
 
 ## Page format
 
@@ -53,7 +63,7 @@ Every page in `wiki/` and `memory/` starts with frontmatter:
 
 ```yaml
 ---
-type: source | concept | entity | learning | memory
+type: source | concept | entity | learning | memory | article
 category: user | project | lesson   # memory pages only
 created: YYYY-MM-DD
 updated: YYYY-MM-DD
@@ -99,5 +109,5 @@ Append one line per operation:
 ## [YYYY-MM-DD] <operation> | <title or path> | <agent>
 ```
 
-Operations: `digest`, `ask`, `save`, `tidy`, `delete`.
+Operations: `digest`, `ask`, `save`, `tidy`, `write`, `delete`.
 To see recent activity: `grep "^## \[" log.md | tail -10`.
